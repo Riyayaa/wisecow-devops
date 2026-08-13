@@ -3,7 +3,7 @@ name: Wisecow CI
 on:
   push:
     branches:
-      - cd-challenge
+      - main
 
 jobs:
   build-and-push:
