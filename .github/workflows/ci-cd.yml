@@ -24,3 +24,9 @@ jobs:
 
       - name: Push Docker image
         run: docker push riyaya01/wisecow:latest
+      - name: Deploy to Kubernetes
+        run: kubectl apply -f k8s/
+          kubectl set image deployment/wisecow wisecow=riyaya01/wisecow:latest
+          kubectl rollout status deployment/wisecow
+
+        
