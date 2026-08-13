@@ -3,11 +3,11 @@ name: Wisecow CI
 on:
   push:
     branches:
-      - main
+      - cd-challenge
 
 jobs:
   build-and-push:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
 
     steps:
       - name: Checkout code
